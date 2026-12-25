@@ -13,7 +13,7 @@ export function Slot({ b }) {
       <span aria-hidden="true" className="flex gap-1">
         {[0, 1, 2].map((i) => <span key={i} className={`h-2.5 w-4 ${i < n ? 'bg-pin' : 'border border-board/25'}`} />)}
       </span>
-      <span aria-hidden="true" className="slug text-muted">{n}/3</span>
+      <span aria-hidden="true" className="slug text-muted">{`${n}/3`}</span>
     </span>
   );
 }
